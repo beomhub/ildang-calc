@@ -9,7 +9,7 @@ from pathlib import Path
 from urllib.parse import urlparse
 
 ROOT = Path(__file__).resolve().parents[1]
-BASE = "https://wjswoqja0-bit.github.io/ildang-calc"
+BASE = "https://beomhub.github.io/ildang-calc"
 
 PAGES = [
     "index.html",
@@ -371,12 +371,12 @@ for name in PAGES:
     ok("mailto:" not in body, f"{name}: mailto 링크 잔존")
 
 ok(
-    "https://github.com/wjswoqja0-bit/ildang-calc/issues"
+    "https://github.com/beomhub/ildang-calc/issues"
     in (ROOT / "contact.html").read_text(encoding="utf-8"),
     "contact.html: GitHub Issues 문의처 없음",
 )
 ok(
-    "https://github.com/wjswoqja0-bit/ildang-calc/issues"
+    "https://github.com/beomhub/ildang-calc/issues"
     in (ROOT / "privacy.html").read_text(encoding="utf-8"),
     "privacy.html: GitHub Issues 문의처 없음",
 )

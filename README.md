@@ -1,4 +1,4 @@
-# 일당계산소 (wjswoqja0-bit.github.io/ildang-calc)
+# 일당계산소 (beomhub.github.io/ildang-calc)
 
 현장·일용직·프리랜서를 위한 급여·세금 계산기 허브. 순수 HTML/CSS/JS 정적 사이트로, 서버·외부 API 없이 동작합니다.
 
@@ -41,8 +41,8 @@ python3 -m http.server 8080
 
 ### GitHub Pages (현재 배포 중)
 
-- 저장소: https://github.com/wjswoqja0-bit/ildang-calc (public)
-- 사이트: https://wjswoqja0-bit.github.io/ildang-calc/
+- 저장소: https://github.com/beomhub/ildang-calc (public)
+- 사이트: https://beomhub.github.io/ildang-calc/
 - 설정: Settings → Pages → Branch `main`, 폴더 `/ (root)`
 - 이 폴더(`sites/gongsu-hub/`)의 내용이 저장소 루트에 그대로 올라가 있습니다. `.nojekyll`이 있으므로 Jekyll 처리를 거치지 않습니다.
 
@@ -62,22 +62,22 @@ git add -A && git commit -m "수정 내용" && git push
 
 사이트에는 개인 이메일을 공개하지 않고, GitHub Issues를 문의 창구로 씁니다.
 
-- https://github.com/wjswoqja0-bit/ildang-calc/issues
+- https://github.com/beomhub/ildang-calc/issues
 - `contact.html`, `privacy.html`, 모든 페이지 footer의 문의 링크가 이 주소를 가리킵니다.
 - 이슈는 공개 게시되므로, 답변용 연락이 필요하면 이용자가 직접 안내하도록 `contact.html`에 적혀 있습니다.
 
 ## 커스텀 도메인을 붙일 때
 
-지금 주소(`wjswoqja0-bit.github.io/ildang-calc`) 대신 도메인을 쓰려면:
+지금 주소(`beomhub.github.io/ildang-calc`) 대신 도메인을 쓰려면:
 
 1. 저장소 루트에 `CNAME` 파일을 추가하고 도메인을 적습니다.
 2. DNS를 GitHub Pages로 연결합니다(Settings → Pages에 표시되는 레코드).
-3. `https://wjswoqja0-bit.github.io/ildang-calc` 문자열을 `sitemap.xml`, `robots.txt`, 각 HTML의 canonical·`og:url`·`og:image`에서 새 도메인으로 바꿉니다.
+3. `https://beomhub.github.io/ildang-calc` 문자열을 `sitemap.xml`, `robots.txt`, 각 HTML의 canonical·`og:url`·`og:image`에서 새 도메인으로 바꿉니다.
 4. `tests/test_calc.py`의 `BASE` 값도 함께 바꾸고 다시 테스트합니다.
 
 ## 배포 전에 바꿀 것
 
-1. **도메인/문의처**: 배포 주소(`https://wjswoqja0-bit.github.io/ildang-calc`)와 GitHub Issues 문의 링크가 모든 페이지에 반영되어 있습니다. 주소가 바뀌면 `sitemap.xml`, `robots.txt`, 각 HTML의 `<link rel="canonical">`, `og:url`, `og:image`, `tests/test_calc.py`의 `BASE`를 함께 바꾸세요.
+1. **도메인/문의처**: 배포 주소(`https://beomhub.github.io/ildang-calc`)와 GitHub Issues 문의 링크가 모든 페이지에 반영되어 있습니다. 주소가 바뀌면 `sitemap.xml`, `robots.txt`, 각 HTML의 `<link rel="canonical">`, `og:url`, `og:image`, `tests/test_calc.py`의 `BASE`를 함께 바꾸세요.
 2. **브랜드명**: `일당계산소`로 통일되어 있습니다. 바꾸려면 모든 HTML의 `일당계산소`, `brand-name`, title, OG 태그를 함께 바꾸세요.
 
 ## AdSense 연결
