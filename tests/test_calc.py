@@ -22,6 +22,10 @@ PAGES = [
 ]
 ALL_HTML = PAGES + ["404.html"]
 
+# 애드센스 소유 확인·광고 로더 (수익화 목적, 계산기 기능과 무관)
+ADSENSE_CLIENT = 'ca-pub-1551182153216994'
+ADSENSE_HOST = "https://pagead2.googlesyndication.com/"
+
 errors = []
 checks = 0
 
@@ -248,6 +252,8 @@ for name in ALL_HTML:
 for name in PAGES:
     d = docs[name]
     html = (ROOT / name).read_text(encoding="utf-8")
+    ok(ADSENSE_CLIENT in html, f"{name}: 애드센스 확인 메타 없음")
+    ok(ADSENSE_HOST in html, f"{name}: 애드센스 로더 없음")
     ok('lang="ko"' in html, f"{name}: lang=ko 없음")
     ok("viewport" in html, f"{name}: viewport 없음")
     ok(d.title.strip() != "", f"{name}: title 없음")
@@ -271,6 +277,9 @@ for name, d in docs.items():
         if parts.fragment and parts.fragment not in ids_by_page[target]:
             errors.append(f"{name}: 앵커 없음 {href}")
     for src in d.srcs:
+        # 계산기 기능은 외부 스크립트에 의존하지 않는다. 예외는 수익화용 애드센스 로더뿐.
+        if src.startswith(ADSENSE_HOST):
+            continue
         if src.startswith(("http://", "https://", "//")):
             errors.append(f"{name}: 외부 스크립트 의존 {src}")
         elif src and not (ROOT / src).exists():
