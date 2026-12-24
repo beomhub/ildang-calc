@@ -1,0 +1,409 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta name="google-adsense-account" content="ca-pub-1551182153216994">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1551182153216994" crossorigin="anonymous"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>일용직 세금 완벽 정리 — 3.3% vs 일용근로소득세(15만 원 공제·2.7%) | 일당계산소</title>
+<meta name="description" content="일용직 세금이 3.3%와 어떻게 다른지, 일급 15만 원 공제·6% 세율·55% 세액공제로 실효 2.7%가 되는 계산식, 소액부징수, 2027년 2.2% 개정과 5월 종합소득세 정산까지 표와 예시로 정리한 가이드입니다.">
+<meta name="theme-color" content="#0e7c66">
+<link rel="canonical" href="https://beomhub.github.io/ildang-calc/guides/daily-worker-tax-guide.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="일당계산소">
+<meta property="og:title" content="일용직 세금 완벽 정리 — 3.3% vs 일용근로소득세(15만 원 공제·2.7%)">
+<meta property="og:description" content="일용근로소득세 계산 6단계, 소액부징수, 2027년 2.2% 개정, 5월 종합소득세 정산까지 표와 예시로 정리했습니다.">
+<meta property="og:url" content="https://beomhub.github.io/ildang-calc/guides/daily-worker-tax-guide.html">
+<meta property="og:image" content="https://beomhub.github.io/ildang-calc/assets/img/og.png">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "일용직 세금 완벽 정리 — 3.3% vs 일용근로소득세(15만 원 공제·2.7%)",
+  "description": "일용직 세금과 3.3% 사업소득 원천징수의 차이, 일용근로소득세 계산식, 소액부징수, 2027년 2.2% 개정, 5월 종합소득세 정산을 정리한 가이드.",
+  "inLanguage": "ko-KR",
+  "datePublished": "2026-12-24",
+  "dateModified": "2026-12-24",
+  "mainEntityOfPage": "https://beomhub.github.io/ildang-calc/guides/daily-worker-tax-guide.html",
+  "author": { "@type": "Organization", "name": "일당계산소", "url": "https://beomhub.github.io/ildang-calc/" },
+  "publisher": { "@type": "Organization", "name": "일당계산소", "url": "https://beomhub.github.io/ildang-calc/" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "홈", "item": "https://beomhub.github.io/ildang-calc/" },
+    { "@type": "ListItem", "position": 2, "name": "가이드", "item": "https://beomhub.github.io/ildang-calc/#guides" },
+    { "@type": "ListItem", "position": 3, "name": "일용직 세금 가이드", "item": "https://beomhub.github.io/ildang-calc/guides/daily-worker-tax-guide.html" }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "일용직인데 3.3%를 뗐습니다. 잘못된 건가요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "근로계약을 맺고 일한 일용근로자라면 일용근로소득세가 원칙이고, 고용관계 없이 인적용역 대가를 받았다면 사업소득 3.3%가 적용됩니다. 같은 현장이라도 계약 형태에 따라 소득 종류가 달라지므로 급여명세서의 소득 구분과 원천징수영수증을 확인하고, 다르다고 판단되면 사업주나 세무 담당에게 소득 구분을 문의하세요." }
+    },
+    {
+      "@type": "Question",
+      "name": "일용근로소득세는 왜 2.7%인가요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "일급에서 15만 원을 근로소득공제로 빼고 남은 금액에 6%를 곱해 산출세액을 구한 뒤, 산출세액의 55%를 근로소득세액공제로 빼기 때문입니다. 6% × (1 − 0.55) = 2.7%가 됩니다. 여기에 지방소득세로 소득세의 10%가 따로 붙습니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "일당 187,000원인데 소득세가 0원이었습니다. 맞나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "하루치 소득세가 1,000원 미만이면 징수하지 않는 소액부징수 규정 때문입니다. 일당 187,000원이면 하루 소득세가 999원이라 매일 받을 때는 0원입니다. 다만 20일치를 모아 받으면 합계 19,980원이 되어 떼집니다. 일당 188,000원부터는 하루치로 받아도 소득세가 1,020원 부과됩니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "2027년 2.2%는 언제부터 누구에게 적용되나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "2027년 1월 1일 이후 대가를 지급하는 분부터 일반 인적용역 사업소득에 적용됩니다. 일한 날이 아니라 지급일이 기준입니다. 의료보건 용역, 보험모집인, 방문판매·후원방문판매원, 음료품 계약배달 판매원은 3.3%가 유지됩니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "3.3%로 원천징수되면 5월에 꼭 신고해야 하나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "사업소득이 있는 개인은 다음 해 5월 종합소득세 신고로 실제 세금을 정산합니다. 원천징수는 미리 낸 세금이므로 소득이 적으면 환급을 받을 수 있고, 신고하지 않으면 환급도 받을 수 없습니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "일용근로소득도 5월 종합소득세 신고 대상인가요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "일용근로소득은 원천징수로 납세가 끝나는 분리과세라 종합소득에 합산하지 않습니다. 다만 같은 해 다른 사업소득이나 근로소득이 있다면 그 소득은 따로 신고해야 합니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "3.3%에는 4대보험이 포함되나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "포함되지 않습니다. 3.3%는 소득세 3%와 지방소득세 0.3%뿐입니다. 4대보험은 별도 기준으로, 일용근로자는 고용보험료 0.9%가 급여에서 공제될 수 있고, 사업소득자는 국민연금·건강보험 지역가입자로 별도 납부합니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "모아서 받으면 세금이 더 많아지나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "소득세 계산은 하루 단위로 하지만, 소액부징수(1,000원 미만 미징수)는 실제 지급 단위로 판단합니다. 일당 180,000원을 매일 받으면 하루 세액 810원이라 0원이지만, 20일치를 모아 받으면 16,200원을 뗍니다. 받는 방식에 따라 달라지므로 지급 단위를 확인하세요." }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">본문 바로가기</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../index.html" aria-label="일당계산소 홈">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none"><rect x="4" y="3" width="16" height="18" rx="3" stroke="#fff" stroke-width="1.7"/><path d="M8 7.5h8" stroke="#fff" stroke-width="1.7" stroke-linecap="round"/><circle cx="8.6" cy="12.2" r="1.15" fill="#fff"/><circle cx="12" cy="12.2" r="1.15" fill="#fff"/><circle cx="15.4" cy="12.2" r="1.15" fill="#fff"/><circle cx="8.6" cy="16.2" r="1.15" fill="#fff"/><circle cx="12" cy="16.2" r="1.15" fill="#fff"/><circle cx="15.4" cy="16.2" r="1.15" fill="#fff"/></svg>
+      </span>
+      <span class="brand-name">일당<em>계산소</em></span>
+    </a>
+    <nav class="main-nav" id="mainNav" aria-label="주요 메뉴">
+      <a href="../index.html">공수 계산</a>
+      <a href="../tax-compare.html">세금 비교</a>
+      <a href="../overtime.html">연장·야간</a>
+      <a href="../severance.html">퇴직·실업</a>
+      <a href="../index.html#guides" class="is-active">가이드</a>
+    </nav>
+    <button class="nav-toggle" type="button" aria-label="메뉴 열기" aria-controls="mainNav" aria-expanded="false"><span></span></button>
+  </div>
+</header>
+
+<section class="page-hero">
+  <div class="wrap">
+    <ul class="breadcrumb">
+      <li><a href="../index.html">홈</a></li>
+      <li><a href="../index.html#guides">가이드</a></li>
+      <li>일용직 세금</li>
+    </ul>
+    <h1>일용직 세금, 3.3%와 일용근로소득세<br>무엇이 다르고 얼마를 떼나</h1>
+    <p class="lead">일당에서 떼는 세금이 어떤 기준으로 정해지는지, 일급 15만 원 공제와 2.7% 계산식, 1,000원 미만 소액부징수, 2027년 2.2% 개정, 다음 해 5월 종합소득세 정산까지 순서대로 정리했습니다.</p>
+  </div>
+</section>
+
+<main id="main">
+  <div class="wrap">
+    <section class="section" style="padding-top:44px">
+      <div class="prose">
+        <div class="callout">
+          <p class="callout-title">30초 요약</p>
+          <p><strong>3.3%</strong>는 프리랜서·개인사업자의 사업소득 원천징수(소득세 3% + 지방소득세 0.3%)이고, <strong>일용근로소득세</strong>는 일급 15만 원을 뺀 금액의 2.7%(6% 세율 × 세액공제 55% 반영)에 지방소득세를 더한 것입니다. 어느 쪽을 고르는 것이 아니라 <strong>계약 형태와 소득 종류</strong>로 정해집니다. 2027년 1월 1일 이후 지급분부터 일반 인적용역 사업소득은 2.2%로 내려갑니다.</p>
+        </div>
+
+        <h2 style="font-size:27px;letter-spacing:-.045em;margin:36px 0 16px">1. 세법상 ‘일용근로자’는 누구인가</h2>
+        <p>소득세법은 근로한 날·시간 또는 근로 성과에 따라 급여를 받는 사람 가운데 <strong>같은 고용주에게 3개월 이상 계속 고용되지 않은 사람</strong>을 일용근로자로 봅니다(소득세법 시행령 제20조). 건설공사 종사자는 기준이 <strong>1년</strong>으로 더 깁니다. 하역작업 등 일부 업무에는 별도 기준이 있습니다.</p>
+        <ul>
+          <li><strong>일반 업종</strong> — 같은 고용주에게 3개월 미만 계속 고용</li>
+          <li><strong>건설공사</strong> — 같은 고용주에게 1년 미만 계속 고용</li>
+          <li>처음부터 3개월(건설 1년) 이상 일하기로 근로계약을 맺었다면, 그 기간 전에 그만두더라도 일반 근로소득으로 처리하는 것이 원칙입니다.</li>
+          <li>‘알바·일당’이라는 이름이나 급여를 일 단위로 계산하는지만으로 정해지지 않습니다. 실제 고용관계와 계약 내용을 봅니다.</li>
+        </ul>
+        <p>여기서 주의할 점은 <strong>세법상 일용근로자</strong>와 <strong>4대보험상 일용근로자</strong>가 다르다는 것입니다. 4대보험에서는 근로계약 기간이 1개월 미만인 사람을 일용근로자로 보고, 1개월 이상 계속 고용되면 고용보험·산재보험뿐 아니라 국민연금·건강보험 가입 대상이 될 수 있습니다. 세금은 소득세법 기준, 보험은 각 보험법 기준으로 따로 판단합니다. 자세한 내용은 <a href="four-major-insurance.html">일용직 4대보험 가이드</a>에서 다룹니다.</p>
+
+        <h2 style="font-size:27px;letter-spacing:-.045em;margin:36px 0 16px">2. 일용근로소득세 계산 6단계</h2>
+        <p>일용근로소득세는 ‘일급 15만 원 공제 → 6% 세율 → 55% 세액공제’라는 세 단계를 거칩니다. 일당 190,000원을 예로 들어 보겠습니다.</p>
+        <div class="table-wrap">
+          <table>
+            <caption>일당 190,000원 하루치 일용근로소득세 계산</caption>
+            <thead>
+              <tr><th scope="col">단계</th><th scope="col">계산</th><th scope="col" style="text-align:right">금액</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>1. 일급</td><td>비과세 수당을 뺀 일급</td><td style="text-align:right">190,000원</td></tr>
+              <tr><td>2. 근로소득공제</td><td>일급 − 150,000원</td><td style="text-align:right">40,000원</td></tr>
+              <tr><td>3. 산출세액</td><td>40,000원 × 6%</td><td style="text-align:right">2,400원</td></tr>
+              <tr><td>4. 근로소득세액공제</td><td>2,400원 × 55%</td><td style="text-align:right">−1,320원</td></tr>
+              <tr><td>5. 소득세</td><td>2,400원 − 1,320원</td><td style="text-align:right"><strong>1,080원</strong></td></tr>
+              <tr><td>6. 지방소득세</td><td>1,080원 × 10% (10원 미만 절사)</td><td style="text-align:right">108원</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>결국 하루 소득세는 <strong>(일급 − 150,000원) × 2.7%</strong>가 됩니다. 지방소득세까지 더하면 실효세율은 과세 대상 금액의 2.97% 수준입니다. 일급이 150,000원 이하면 과세 대상이 0원이라 소득세도 0원입니다.</p>
+        <p>반면 3.3%는 이런 공제 없이 <strong>세전 금액 전체</strong>에 3%를 곱합니다. 같은 190,000원이라도 3.3%는 소득세 5,700원과 지방소득세 570원, 합계 6,270원입니다. 일용근로소득세(1,188원)와 하루에 5,082원 차이가 납니다.</p>
+
+        <h2 style="font-size:27px;letter-spacing:-.045em;margin:36px 0 16px">3. 소액부징수 — 1,000원 미만은 떼지 않습니다</h2>
+        <p>원천징수할 소득세가 <strong>1,000원 미만</strong>이면 징수하지 않는 규정이 있습니다(소득세법 제86조). 여기서 기준은 하루가 아니라 <strong>실제로 지급하는 단위</strong>입니다. 며칠 치를 모아 한 번에 지급하면 하루치 세액을 날마다 계산해 더한 합계로 판단합니다.</p>
+        <div class="table-wrap">
+          <table>
+            <caption>일당별 하루 세액과 지급 방식에 따른 차이 (모아서 20일 지급 기준)</caption>
+            <thead>
+              <tr><th scope="col">일당</th><th scope="col" style="text-align:right">하루 소득세</th><th scope="col" style="text-align:right">매일 받을 때 (하루)</th><th scope="col" style="text-align:right">20일치 모아 받을 때 (소득세+지방세)</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>150,000원</td><td style="text-align:right">0원</td><td style="text-align:right">0원</td><td style="text-align:right">0원</td></tr>
+              <tr><td>160,000원</td><td style="text-align:right">270원</td><td style="text-align:right">0원</td><td style="text-align:right">5,940원</td></tr>
+              <tr><td>180,000원</td><td style="text-align:right">810원</td><td style="text-align:right">0원</td><td style="text-align:right">17,820원</td></tr>
+              <tr><td>187,000원</td><td style="text-align:right">999원</td><td style="text-align:right">0원</td><td style="text-align:right">21,970원</td></tr>
+              <tr class="is-highlight"><td>188,000원</td><td style="text-align:right">1,020원</td><td style="text-align:right">1,120원</td><td style="text-align:right">22,570원</td></tr>
+              <tr><td>190,000원</td><td style="text-align:right">1,080원</td><td style="text-align:right">1,180원</td><td style="text-align:right">23,760원</td></tr>
+              <tr><td>200,000원</td><td style="text-align:right">1,350원</td><td style="text-align:right">1,480원</td><td style="text-align:right">29,700원</td></tr>
+              <tr><td>250,000원</td><td style="text-align:right">2,700원</td><td style="text-align:right">2,970원</td><td style="text-align:right">59,400원</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="small" style="color:#667085">소득세·지방소득세는 10원 미만을 절사합니다. 4대보험료와 비과세 수당은 반영하지 않았습니다. <a href="../index.html">공수·일당 실수령액 계산기</a>에서 ‘매일 받음 / 모아서 받음’을 바꿔 직접 확인할 수 있습니다.</p>
+        <p>같은 돈을 벌어도 지급 방식에 따라 통장에 들어오는 금액이 달라지는 이유가 여기에 있습니다. 다만 소액부징수는 떼지 않겠다는 것일 뿐 다음 해 5월에 종합소득세 신고 대상이 되는 것은 아니며, 일용근로소득은 원천징수로 납세가 끝나는 분리과세입니다.</p>
+
+        <h2 style="font-size:27px;letter-spacing:-.045em;margin:36px 0 16px">4. 3.3% 사업소득 — 구조와 5월 정산</h2>
+        <p>고용관계 없이 강의·디자인·배달·대리운전 같은 인적용역을 제공하고 대가를 받으면 사업소득으로 처리됩니다. 돈을 주는 쪽이 소득세 3%와 지방소득세 0.3%, 합계 3.3%를 미리 떼고 지급합니다.</p>
+        <ul>
+          <li><strong>원천징수는 최종 세금이 아닙니다.</strong> 다음 해 5월 종합소득세 신고에서 1년 동안의 수입에서 필요경비와 각종 공제를 빼고 실제 세금을 계산한 뒤, 미리 낸 세금을 빼고 정산합니다.</li>
+          <li>소득이 적거나 경비가 많이 잡히면 그동안 떼인 3.3%보다 실제 세금이 적어 <strong>환급</strong>을 받을 수 있습니다. 반대로 소득이 많으면 5월에 <strong>추가 납부</strong>할 수 있습니다.</li>
+          <li>신고하지 않으면 환급도 받을 수 없고, 무신고 가산세가 붙을 수 있습니다. 지급명세서는 홈택스에서 조회할 수 있으니 5월 전에 미리 확인해 두세요.</li>
+          <li>사업소득이 일정 기준을 넘으면 장부 기장(복식부기) 의무가 생길 수 있습니다. 경비율 적용과 기장 여부는 세무사·국세청 상담으로 확인하는 것이 안전합니다.</li>
+        </ul>
+
+        <h2 style="font-size:27px;letter-spacing:-.045em;margin:36px 0 16px">5. 실제 숫자로 보는 세후 실수령액</h2>
+        <p>일당 15만·19만·25만 원으로 월 10일 또는 20일 일했을 때 세 방식의 실수령액을 비교하면 다음과 같습니다.</p>
+        <div class="table-wrap">
+          <table>
+            <caption>일당 × 근무일수별 실수령액 (2026년 지급분 · 1공수 기준)</caption>
+            <thead>
+              <tr><th scope="col">일당</th><th scope="col">근무일수</th><th scope="col" style="text-align:right">세전 합계</th><th scope="col" style="text-align:right">3.3% 실수령</th><th scope="col" style="text-align:right">2.2% 실수령</th><th scope="col" style="text-align:right">일용근로소득세 실수령</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>150,000원</td><td>10일</td><td style="text-align:right">1,500,000원</td><td style="text-align:right">1,450,500원</td><td style="text-align:right">1,467,000원</td><td style="text-align:right"><strong>1,500,000원</strong></td></tr>
+              <tr><td>150,000원</td><td>20일</td><td style="text-align:right">3,000,000원</td><td style="text-align:right">2,901,000원</td><td style="text-align:right">2,934,000원</td><td style="text-align:right"><strong>3,000,000원</strong></td></tr>
+              <tr><td>190,000원</td><td>10일</td><td style="text-align:right">1,900,000원</td><td style="text-align:right">1,837,300원</td><td style="text-align:right">1,858,200원</td><td style="text-align:right"><strong>1,888,120원</strong></td></tr>
+              <tr class="is-highlight"><td>190,000원</td><td>20일</td><td style="text-align:right">3,800,000원</td><td style="text-align:right">3,674,600원</td><td style="text-align:right">3,716,400원</td><td style="text-align:right"><strong>3,776,240원</strong></td></tr>
+              <tr><td>250,000원</td><td>10일</td><td style="text-align:right">2,500,000원</td><td style="text-align:right">2,417,500원</td><td style="text-align:right">2,445,000원</td><td style="text-align:right"><strong>2,470,300원</strong></td></tr>
+              <tr><td>250,000원</td><td>20일</td><td style="text-align:right">5,000,000원</td><td style="text-align:right">4,835,000원</td><td style="text-align:right">4,890,000원</td><td style="text-align:right"><strong>4,940,600원</strong></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>일당이 낮을수록 일용근로소득세와 3.3%의 차이가 커집니다. 일당 15만 원은 일용근로소득세가 0원이지만 3.3%는 월 3,000,000원 기준으로 99,000원을 뗍니다. 일용근로소득세 실수령액은 여러 날치를 모아 지급하는 기준이며, 매일 받으면 위 소액부징수 표처럼 달라질 수 있습니다.</p>
+
+        <h2 style="font-size:27px;letter-spacing:-.045em;margin:36px 0 16px">6. 2027년 2.2% 개정 — 확정된 내용과 적용 시점</h2>
+        <p>2026년 12월 2일 국회 본회의를 통과하고 12월 22일 공포된 소득세법 개정(법률 제22151호)으로, <strong>2027년 1월 1일 이후 지급분</strong>부터 일반 인적용역 사업소득의 원천징수세율이 소득세 3%에서 2%로 내려갑니다. 지방소득세는 소득세의 10%라 함께 0.3%에서 0.2%가 되어 합계 <strong>3.3% → 2.2%</strong>가 됩니다.</p>
+        <div class="table-wrap">
+          <table>
+            <caption>2026년 지급분과 2027년 1월 1일 이후 지급분 비교</caption>
+            <thead>
+              <tr><th scope="col">구분</th><th scope="col">2026년 지급분</th><th scope="col">2027년 1월 1일 이후 지급분</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>일반 인적용역 사업소득</td><td>소득세 3% + 지방소득세 0.3% = 3.3%</td><td><strong>소득세 2% + 지방소득세 0.2% = 2.2%</strong></td></tr>
+              <tr><td>의료보건 용역(시행령으로 범위 결정)</td><td>3.3%</td><td>3.3% 유지</td></tr>
+              <tr><td>보험모집인</td><td>3.3%</td><td>3.3% 유지</td></tr>
+              <tr><td>방문판매원·후원방문판매원</td><td>3.3%</td><td>3.3% 유지</td></tr>
+              <tr><td>음료품 계약배달 판매원</td><td>3.3%</td><td>3.3% 유지</td></tr>
+              <tr><td>일용근로자(일급 15만 원 공제, 6% 세율)</td><td>변동 없음</td><td>변동 없음</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p><strong>적용 기준은 지급일</strong>입니다. 2026년 12월에 일을 마쳤어도 대금을 2027년 1월에 받으면 2.2%이고, 2027년 1월에 일했어도 2026년 12월 31일까지 받았다면 3.3%입니다. 원천징수액이 줄어드는 만큼 통장에 들어오는 돈은 늘지만, 원천징수는 미리 내는 세금이므로 다음 해 5월 종합소득세 신고에서 실제 세금은 그대로 정산됩니다. 미리 덜 뗀 만큼 환급액이 줄거나 더 낼 수 있으니, 원천징수액의 차이를 모아 두는 것이 안전합니다.</p>
+        <p>세 방식의 차이를 표와 그래프로 함께 보려면 <a href="../tax-compare.html">3.3%·2.2%·일용직 비교 계산기</a>를 이용하세요.</p>
+
+        <h2 style="font-size:27px;letter-spacing:-.045em;margin:36px 0 16px">7. 내 소득이 어느 쪽인지 확인하는 방법</h2>
+        <ol>
+          <li><strong>급여명세서의 소득 구분</strong>을 봅니다. ‘사업소득’이면 3.3%, ‘일용근로소득’이면 일용근로소득세입니다.</li>
+          <li><strong>원천징수영수증</strong>을 받아 원천징수 세율과 소득 구분을 확인합니다. 연말에 발급 요청할 수 있습니다.</li>
+          <li><strong>홈택스</strong>에서 지급명세서·원천징수 내역을 조회해 둡니다. 사업소득은 다음 해 5월 신고 전에 미리 확인하는 것이 좋습니다.</li>
+          <li>계약서에 근무 기간과 급여 계산 방식이 어떻게 적혀 있는지 확인합니다.</li>
+        </ol>
+        <div class="callout warn">
+          <p class="callout-title">주의</p>
+          <p>‘일용직’이라고 불리는데 3.3%가 떼였다면, 계약이 용역계약이었는지 또는 인력사무소를 통한 고용관계였는지를 먼저 확인하세요. 소득 구분이 실제와 다르다고 판단되면 사업주·세무 담당에게 문의하고, 필요하면 국세청 상담(126)이나 세무사와 상담하세요. 반대로 일용근로소득으로 처리됐는데 실제로는 3개월(건설 1년) 이상 계속 고용이었다면 일반 근로소득으로 연말정산 대상이 될 수 있습니다.</p>
+        </div>
+
+        <h2 style="font-size:27px;letter-spacing:-.045em;margin:36px 0 16px">8. 흔한 실수 체크리스트</h2>
+        <ul>
+          <li>일당 <strong>전체</strong>에 2.7%를 곱해 계산 — 15만 원 공제는 빼고 계산해야 합니다.</li>
+          <li>3.3%에 4대보험이 포함된다고 생각 — 3.3%는 소득세와 지방소득세뿐입니다.</li>
+          <li>매일 받으면 0원이던 소득세가 모아 받으면 붙는 것을 놓침 — 소액부징수는 지급 단위로 판단합니다.</li>
+          <li>2027년 2.2%를 ‘일한 날’ 기준으로 계산 — 지급일이 기준입니다.</li>
+          <li>2.2%로 덜 떼인 세금을 5월 정산 대비 없이 다 써 버림 — 원천징수는 미리 내는 세금입니다.</li>
+          <li>일용근로소득이라고 해서 5월 종합소득세 신고를 아예 하지 않음 — 다른 사업소득·근로소득이 있다면 그 소득은 따로 신고해야 합니다.</li>
+        </ul>
+
+        <div class="callout">
+          <p class="callout-title">이어서 보면 좋은 글</p>
+          <p>공수·반공·잔업 계산과 정산서 대조는 <a href="gongsu-salary-guide.html">공수·일당 정산 실전 가이드</a>, 고용·산재·국민연금·건강보험 가입 조건은 <a href="four-major-insurance.html">일용직 4대보험 가이드</a>, 퇴직금과 퇴직공제금은 <a href="severance-pay-guide.html">퇴직금 가이드</a>에서 확인하세요.</p>
+        </div>
+      </div>
+    </section>
+
+    <div class="ad-slot" role="complementary" aria-label="광고 영역"><!-- AdSense Slot --></div>
+
+    <section class="section" id="faq">
+      <div class="section-head">
+        <p class="kicker">자주 묻는 질문</p>
+        <h2>일용직 세금, 이것이 궁금합니다</h2>
+      </div>
+      <div class="faq">
+        <details class="faq-item" open>
+          <summary>일용직인데 3.3%를 뗐습니다. 잘못된 건가요?</summary>
+          <div class="faq-a"><p>근로계약을 맺고 일한 일용근로자라면 일용근로소득세가 원칙이고, 고용관계 없이 인적용역 대가를 받았다면 사업소득 3.3%가 적용됩니다. 같은 현장이라도 계약 형태에 따라 소득 종류가 달라지므로 급여명세서의 소득 구분과 원천징수영수증을 확인하고, 다르다고 판단되면 사업주나 세무 담당에게 소득 구분을 문의하세요.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>일용근로소득세는 왜 2.7%인가요?</summary>
+          <div class="faq-a"><p>일급에서 15만 원을 근로소득공제로 빼고 남은 금액에 6%를 곱해 산출세액을 구한 뒤, 산출세액의 55%를 근로소득세액공제로 빼기 때문입니다. 6% × (1 − 0.55) = 2.7%가 됩니다. 여기에 지방소득세로 소득세의 10%가 따로 붙습니다.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>일당 187,000원인데 소득세가 0원이었습니다. 맞나요?</summary>
+          <div class="faq-a"><p>하루치 소득세가 1,000원 미만이면 징수하지 않는 소액부징수 규정 때문입니다. 일당 187,000원이면 하루 소득세가 999원이라 매일 받을 때는 0원입니다. 다만 20일치를 모아 받으면 합계 19,980원이 되어 떼집니다. 일당 188,000원부터는 하루치로 받아도 소득세가 1,020원 부과됩니다.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>2027년 2.2%는 언제부터 누구에게 적용되나요?</summary>
+          <div class="faq-a"><p>2027년 1월 1일 이후 대가를 지급하는 분부터 일반 인적용역 사업소득에 적용됩니다. 일한 날이 아니라 지급일이 기준입니다. 의료보건 용역, 보험모집인, 방문판매·후원방문판매원, 음료품 계약배달 판매원은 3.3%가 유지됩니다.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>3.3%로 원천징수되면 5월에 꼭 신고해야 하나요?</summary>
+          <div class="faq-a"><p>사업소득이 있는 개인은 다음 해 5월 종합소득세 신고로 실제 세금을 정산합니다. 원천징수는 미리 낸 세금이므로 소득이 적으면 환급을 받을 수 있고, 신고하지 않으면 환급도 받을 수 없습니다.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>일용근로소득도 5월 종합소득세 신고 대상인가요?</summary>
+          <div class="faq-a"><p>일용근로소득은 원천징수로 납세가 끝나는 분리과세라 종합소득에 합산하지 않습니다. 다만 같은 해 다른 사업소득이나 근로소득이 있다면 그 소득은 따로 신고해야 합니다.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>3.3%에는 4대보험이 포함되나요?</summary>
+          <div class="faq-a"><p>포함되지 않습니다. 3.3%는 소득세 3%와 지방소득세 0.3%뿐입니다. 4대보험은 별도 기준으로, 일용근로자는 고용보험료 0.9%가 급여에서 공제될 수 있고, 사업소득자는 국민연금·건강보험 지역가입자로 별도 납부합니다.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>모아서 받으면 세금이 더 많아지나요?</summary>
+          <div class="faq-a"><p>소득세 계산은 하루 단위로 하지만, 소액부징수(1,000원 미만 미징수)는 실제 지급 단위로 판단합니다. 일당 180,000원을 매일 받으면 하루 세액 810원이라 0원이지만, 20일치를 모아 받으면 16,200원을 뗍니다. 받는 방식에 따라 달라지므로 지급 단위를 확인하세요.</p></div>
+        </details>
+      </div>
+    </section>
+
+    <section class="section" id="related">
+      <div class="section-head">
+        <p class="kicker">이어서 계산</p>
+        <h2>다음에 필요한 계산기와 가이드</h2>
+      </div>
+      <div class="related-grid">
+        <a class="related-card" href="../tax-compare.html">
+          <span class="related-icon">%</span>
+          <h3>3.3% vs 2.2% vs 일용직</h3>
+          <p>같은 일당·근무일수로 세 방식의 공제액과 실수령액 차이를 표와 그래프로 비교합니다.</p>
+          <span class="related-arrow">비교 계산하기 →</span>
+        </a>
+        <a class="related-card" href="../index.html">
+          <span class="related-icon">₩</span>
+          <h3>공수·일당 실수령액</h3>
+          <p>일당·공수·근무일수와 지급 방식을 넣어 세후 실수령액을 바로 계산합니다.</p>
+          <span class="related-arrow">계산하기 →</span>
+        </a>
+        <a class="related-card" href="four-major-insurance.html">
+          <span class="related-icon">🛡</span>
+          <h3>일용직 4대보험 가입 기준</h3>
+          <p>산재·고용·국민연금·건강보험 가입 조건과 2026년 요율을 한눈에 정리했습니다.</p>
+          <span class="related-arrow">가이드 읽기 →</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="section" id="disclaimer">
+      <div class="prose">
+        <div class="callout warn">
+          <p class="callout-title">참고용 안내</p>
+          <p>이 가이드는 공개된 세법과 국세청·기획재정부 자료를 바탕으로 한 <strong>일반 정보</strong>이며 세무 자문이 아닙니다. 실제 원천징수세액과 종합소득세는 개인의 소득·경비·공제와 계약 형태에 따라 달라질 수 있으므로, 신고나 분쟁이 중요한 사안은 국세청 상담(126)이나 세무사와 확인하세요.</p>
+        </div>
+        <p class="small">최종 업데이트: 2026년 12월 24일 · 적용 기준: 2026년 소득세법, 2027년 1월 1일 이후 지급분 2.2% 개정(법률 제22151호, 2026. 12. 22. 공포).</p>
+        <div class="sources">
+          <h3>참고한 공식 자료</h3>
+          <ul>
+            <li>국가법령정보센터 — 소득세법 제47조(근로소득공제), 제59조(근로소득세액공제), 제86조(소액부징수), 제129조(원천징수세율), 제134조, 시행령 제20조, 법률 제22151호 (<a href="https://www.law.go.kr" target="_blank" rel="noopener noreferrer">law.go.kr</a>)</li>
+            <li>국세청 홈택스 — 일용근로소득 원천징수·지급명세서 안내 (<a href="https://www.hometax.go.kr" target="_blank" rel="noopener noreferrer">hometax.go.kr</a>)</li>
+            <li>국세청 — 사업소득 원천징수·종합소득세 신고 안내 (<a href="https://www.nts.go.kr" target="_blank" rel="noopener noreferrer">nts.go.kr</a>)</li>
+            <li>기획재정부 — 2026년 세제개편안 및 소득세법 개정안 국회 본회의 통과(2026. 12. 2.)</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <a class="brand" href="../index.html">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none"><rect x="4" y="3" width="16" height="18" rx="3" stroke="#fff" stroke-width="1.7"/><path d="M8 7.5h8" stroke="#fff" stroke-width="1.7" stroke-linecap="round"/><circle cx="8.6" cy="12.2" r="1.15" fill="#fff"/><circle cx="12" cy="12.2" r="1.15" fill="#fff"/><circle cx="15.4" cy="12.2" r="1.15" fill="#fff"/><circle cx="8.6" cy="16.2" r="1.15" fill="#fff"/><circle cx="12" cy="16.2" r="1.15" fill="#fff"/><circle cx="15.4" cy="16.2" r="1.15" fill="#fff"/></svg>
+        </span>
+        <span class="brand-name" style="color:#fff">일당계산소</span>
+      </a>
+      <p class="footer-about">현장·일용직·프리랜서가 매달 확인해야 하는 급여와 세금을 한곳에서 계산합니다. 회원가입 없이, 입력값은 브라우저에서만 처리합니다.</p>
+    </div>
+    <div class="footer-col">
+      <h4>계산기</h4>
+      <ul>
+        <li><a href="../index.html">공수·일당 실수령액</a></li>
+        <li><a href="../tax-compare.html">3.3%·2.2%·일용직 비교</a></li>
+        <li><a href="../overtime.html">연장·야간·휴일수당</a></li>
+        <li><a href="../severance.html">퇴직공제금·실업급여</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>가이드</h4>
+      <ul>
+        <li><a href="daily-worker-tax-guide.html">일용직 세금·3.3%</a></li>
+        <li><a href="gongsu-salary-guide.html">공수·일당 정산</a></li>
+        <li><a href="four-major-insurance.html">일용직 4대보험</a></li>
+        <li><a href="severance-pay-guide.html">퇴직금 조건과 계산</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>사이트 안내</h4>
+      <ul>
+        <li><a href="../about.html">사이트 소개</a></li>
+        <li><a href="../privacy.html">개인정보처리방침</a></li>
+        <li><a href="../contact.html">문의하기</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <p>© <span data-year>2026</span> 일당계산소. 계산 결과는 참고용이며 법적·세무적 효력이 없습니다.</p>
+    <p>문의: <a href="https://github.com/beomhub/ildang-calc/issues" target="_blank" rel="noopener noreferrer">GitHub Issues</a></p>
+  </div>
+</footer>
+
+<script src="../assets/js/common.js"></script>
+</body>
+</html>

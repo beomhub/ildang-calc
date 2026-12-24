@@ -10,6 +10,11 @@ sites/gongsu-hub/
 ├── tax-compare.html    3.3% vs 2.2% vs 일용직 비교 (표 + 막대 그래프)
 ├── overtime.html       연장·야간·휴일수당 + 주휴수당
 ├── severance.html      건설일용직 퇴직공제금 + 실업급여
+├── guides/             정산 가이드 4편 (세금·공수·4대보험·퇴직금)
+│   ├── daily-worker-tax-guide.html    일용직 세금·3.3% 완벽 정리
+│   ├── gongsu-salary-guide.html       현장 공수·일당 정산 실전 가이드
+│   ├── four-major-insurance.html      일용직 4대보험 가입 기준
+│   └── severance-pay-guide.html       일용직·계약직 퇴직금 조건과 계산법
 ├── about.html          사이트 소개 (AdSense 필수)
 ├── privacy.html        개인정보처리방침 (AdSense 필수, 쿠키·광고 고지 포함)
 ├── contact.html        문의 안내 (AdSense 필수)

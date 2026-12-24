@@ -2,6 +2,7 @@
 """일당계산소 정적 사이트 검증: 계산식, 내부 링크, 메타데이터, 접근성 기본값."""
 import json
 import math
+import posixpath
 import re
 import sys
 from html.parser import HTMLParser
@@ -16,6 +17,10 @@ PAGES = [
     "tax-compare.html",
     "overtime.html",
     "severance.html",
+    "guides/daily-worker-tax-guide.html",
+    "guides/gongsu-salary-guide.html",
+    "guides/four-major-insurance.html",
+    "guides/severance-pay-guide.html",
     "about.html",
     "privacy.html",
     "contact.html",
@@ -270,7 +275,11 @@ for name, d in docs.items():
         if href.startswith(("http://", "https://", "mailto:", "tel:", "javascript:")):
             continue
         parts = urlparse(href)
-        target = parts.path or name
+        base_dir = posixpath.dirname(name)
+        if parts.path:
+            target = posixpath.normpath(posixpath.join(base_dir, parts.path))
+        else:
+            target = name
         if target not in ids_by_page:
             errors.append(f"{name}: 링크 대상 없음 {href}")
             continue
@@ -282,14 +291,14 @@ for name, d in docs.items():
             continue
         if src.startswith(("http://", "https://", "//")):
             errors.append(f"{name}: 외부 스크립트 의존 {src}")
-        elif src and not (ROOT / src).exists():
+        elif src and not (ROOT / posixpath.normpath(posixpath.join(posixpath.dirname(name), src))).exists():
             errors.append(f"{name}: src 파일 없음 {src}")
     for rel, href in d.styles:
         if rel == "canonical":
             continue
         if href.startswith(("http://", "https://", "//")):
             errors.append(f"{name}: 외부 스타일 의존 {href}")
-        elif not (ROOT / href).exists():
+        elif not (ROOT / posixpath.normpath(posixpath.join(posixpath.dirname(name), href))).exists():
             errors.append(f"{name}: 스타일 파일 없음 {href}")
     for ctl in d.aria_controls:
         if ctl not in ids_by_page[name]:
